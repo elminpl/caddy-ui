@@ -66,6 +66,17 @@ export default {
         },
     },
 
+    security: {
+        title: 'Bezpieczeństwo',
+        user: 'Użytkownik',
+        auth: 'Uwierzytelnianie',
+        userHint: 'Zmień nazwę użytkownika lub hasło administratora. Zapisanie zmian spowoduje wylogowanie z innych przeglądarek i odnowienie bieżącej sesji. Tokeny API oraz klucz odzyskiwania pozostaną ważne.',
+        currentPassword: 'Obecne hasło',
+        newPassword: 'Nowe hasło',
+        passwordHint: 'Pozostaw pole puste, aby zachować obecne hasło.',
+        saved: 'Dane logowania administratora zostały zaktualizowane.',
+    },
+
     login: {
         username: 'Użytkownik',
     },
