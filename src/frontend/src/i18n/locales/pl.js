@@ -78,6 +78,39 @@ export default {
     },
 
     login: {
-        username: 'Użytkownik',
+        serverManager: 'Menedżer serwera',
+        sessionExpired: 'Twoja sesja wygasła. Zaloguj się ponownie.',
+        failed: 'Logowanie nie powiodło się',
+        serverUnreachable: 'Nie można połączyć się z serwerem',
+        username: 'Nazwa użytkownika',
+        password: 'Hasło',
+        signingIn: 'Logowanie...',
+        signIn: 'Zaloguj się',
+        retry: 'Spróbuj ponownie',
+        setupTitle: 'Utwórz konto administratora',
+        setupHint: 'Ustaw dane logowania dla tej instalacji. Istniejąca konfiguracja i ustawienia zostaną zachowane.',
+        enrollmentHint: 'Zapisz tutaj dane logowania administratora. Po zakończeniu konfiguracji dotychczasowe dane logowania ze zmiennych środowiskowych nie będą już używane.',
+        legacyHint: 'Zaloguj się przy użyciu dotychczasowych danych logowania, aby zakończyć konfigurację nowego mechanizmu logowania.',
+        confirmPassword: 'Potwierdź hasło',
+        passwordHint: 'Użyj co najmniej 12 znaków. Hasło może mieć maksymalnie 1024 bajty.',
+        passwordMismatch: 'Hasła nie są zgodne.',
+        saving: 'Zapisywanie...',
+        completeSetup: 'Zakończ konfigurację',
+        saveRecoveryKey: 'Zapisz klucz odzyskiwania',
+        recoveryKey: 'Klucz odzyskiwania',
+        recoveryKeyHint: 'Przechowuj ten klucz w bezpiecznym miejscu. Jest wyświetlany tylko raz i umożliwia zresetowanie hasła. Jego użycie spowoduje wygenerowanie nowego klucza i wylogowanie ze wszystkich przeglądarek.',
+        savedRecoveryKey: 'Klucz odzyskiwania został przeze mnie zapisany',
+        continue: 'Kontynuuj',
+        recoveryTitle: 'Zresetuj hasło administratora',
+        recoveryHint: 'Wprowadź klucz odzyskiwania i ustaw nowe hasło. Procedura odzyskiwania usunie wszystkie klucze dostępu (passkeys) oraz tokeny API i zakończy wszystkie aktywne sesje. Otrzymasz nowy klucz odzyskiwania.',
+        resetPassword: 'Zresetuj hasło',
+        backToLogin: 'Wróć do logowania',
+        forgotPassword: 'Użyj klucza odzyskiwania',
+
     },
+
+    languagePicker: {
+        chooseLanguage: 'Wybierz język',
+    },
+
 };
