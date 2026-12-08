@@ -82,7 +82,7 @@ export default {
         sessionExpired: 'Twoja sesja wygasła. Zaloguj się ponownie.',
         failed: 'Logowanie nie powiodło się',
         serverUnreachable: 'Nie można połączyć się z serwerem',
-        username: 'Nazwa użytkownika',
+        username: 'Użytkownik',
         password: 'Hasło',
         signingIn: 'Logowanie...',
         signIn: 'Zaloguj się',
